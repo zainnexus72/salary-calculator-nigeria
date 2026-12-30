@@ -47,7 +47,8 @@ Enemy-eye flaws found and fixed during build: employer contributions must not re
 ## TODOs before launch
 - [ ] Replace placeholder URL everywhere if Cloudflare assigns a different subdomain.
 - [ ] Insert the real Google Search Console verification meta tag (HTML comment marks the spot; exactly one tag).
-- [ ] Replace the 13 ad placeholders with Zain's own Adsterra banner units via same-origin ad-frame iframes (method section 9); confirm Approved + Active; clean banners only.
 - [ ] Re-verify ₦70,000 minimum wage and 2026 PAYE bands against official sources at launch; update "checked" date.
 - [ ] Live mobile check at 390px after deploy (theme toggle, calculator, sticky ad close, no overflow) before calling it done.
 - [ ] Confirm the other six cross-linked sites are live at their placeholder slugs, or update links.
+
+- Ads implemented locally 2026-12-30: real Adsterra clean banner units (728x90/300x250/320x50/160x600) in all 13 slots via same-origin `ad-frame.html` (key/size whitelist validation). Pending: push, deploy, live verification. Note: Adsterra has no finance category (Other used) and no gambling blocklist control was found; adult ads OFF. Gambling is not claimed blocked.
