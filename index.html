@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salary Calculator Nigeria — Gross to Net Take-Home Pay (2026)</title>
+<meta name="description" content="Free Nigeria salary calculator: convert gross pay to net take-home pay with 2026 PAYE bands, employee pension 8%, optional NHF and health deductions, itemised monthly and annual breakdown.">
+<link rel="canonical" href="https://salary-calculator-nigeria.pages.dev/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Salary Calculator Nigeria — Gross to Net Take-Home Pay">
+<meta property="og:description" content="See your Nigerian payslip clearly: gross pay, pension, NHF, health, 2026 PAYE tax and net monthly take-home pay.">
+<meta property="og:image" content="https://salary-calculator-nigeria.pages.dev/og.svg">
+<meta property="og:url" content="https://salary-calculator-nigeria.pages.dev/">
+<meta property="og:site_name" content="Salary Calculator Nigeria">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Salary Calculator Nigeria — Gross to Net Take-Home Pay">
+<meta name="twitter:description" content="Free gross-to-net salary calculator for Nigeria with 2026 PAYE, pension, NHF and health deductions itemised.">
+<meta name="twitter:image" content="https://salary-calculator-nigeria.pages.dev/og.svg">
+<!-- TODO: Add the single Google Search Console site-verification meta tag here once Zain's Search Console property is created. Do not invent a tag. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Crect x='12' y='18' width='40' height='28' rx='4' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M17 25h6M41 39h6' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>
+(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"Salary Calculator Nigeria","url":"https://salary-calculator-nigeria.pages.dev/","logo":"https://salary-calculator-nigeria.pages.dev/og.svg"},
+{"@type":"WebSite","name":"Salary Calculator Nigeria","url":"https://salary-calculator-nigeria.pages.dev/","inLanguage":"en-NG"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salary-calculator-nigeria.pages.dev/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How is net salary calculated in Nigeria?","acceptedAnswer":{"@type":"Answer","text":"Net pay is gross pay minus employee pension, any NHF and health deductions you actually pay, PAYE income tax, and other payslip deductions. Employer pension and health contributions are paid on top and are not deducted from your salary."}},
+{"@type":"Question","name":"What pension rate is deducted from salary in Nigeria?","acceptedAnswer":{"@type":"Answer","text":"The employee contributes at least 8% and the employer at least 10% of monthly emoluments, which must not be less than basic salary plus housing and transport allowances."}},
+{"@type":"Question","name":"Is NHF deducted from every Nigerian salary?","acceptedAnswer":{"@type":"Answer","text":"No. NHF is 2.5%, but whether it applies and whether the base is basic salary or monthly income depends on sector and employer practice, so this calculator leaves NHF off until you switch it on."}},
+{"@type":"Question","name":"Which PAYE bands does this calculator use?","acceptedAnswer":{"@type":"Answer","text":"It uses the Nigeria Tax Act 2025 bands in force from 1 January 2026: the first ₦800,000 of annual chargeable income at 0%, then 15%, 18%, 21%, 23% and 25% on higher slices."}},
+{"@type":"Question","name":"Why is monthly PAYE an estimate?","acceptedAnswer":{"@type":"Answer","text":"PAYE bands are annual. Dividing annual tax by 12 is exact only when pay is even every month. Bonuses, arrears or a mid-year start need cumulative payroll treatment by your employer."}},
+{"@type":"Question","name":"Does this site store my salary figures?","acceptedAnswer":{"@type":"Answer","text":"No. Calculations happen in your browser and financial inputs are never stored or sent anywhere. Only your light/dark theme choice is saved on your device."}}
+]}]}
+</script>
+<style>
+:root{color-scheme:light;--bg:#fff;--fg:#000;--muted:#444;--card:#fff;--soft:#f4f4f4;--line:#d9d9d9;--btn:#000;--btnfg:#fff;--focus:#000}
+html[data-theme="dark"]{color-scheme:dark;--bg:#000;--fg:#fff;--muted:#cfcfcf;--card:#0a0a0a;--soft:#171717;--line:#333;--btn:#fff;--btnfg:#000;--focus:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;padding-bottom:76px;overflow-x:hidden}
+a{color:var(--fg);text-underline-offset:3px}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+header.site{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;min-width:0}.brand span{overflow-wrap:anywhere}
+.logo{width:44px;height:44px;flex:0 0 auto}.logo .sq{fill:var(--fg)}.logo .glyph{stroke:var(--bg);fill:none;stroke-width:4;stroke-linecap:round}
+footer .logo .sq{fill:#fff}footer .logo .glyph{stroke:#000}
+.theme-btn{min-width:48px;min-height:48px;border:1px solid var(--fg);border-radius:999px;background:var(--bg);color:var(--fg);cursor:pointer;display:grid;place-items:center}
+.theme-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+html[data-theme="light"] .icon-sun{display:none}html[data-theme="dark"] .icon-moon{display:none}
+.hero{padding:34px 0 10px}.eyebrow{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:var(--muted)}
+h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.05;margin:.25rem 0 .7rem;letter-spacing:-.03em}
+h2{font-size:clamp(1.45rem,4vw,2.1rem);line-height:1.15;margin:0 0 .6rem}h3{margin:.2rem 0 .4rem}
+.lede{font-size:1.08rem;color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);gap:22px;align-items:start;margin:24px 0}
+.card{border:1px solid var(--line);border-radius:20px;background:var(--card);padding:22px;box-shadow:0 12px 34px rgba(0,0,0,.07)}
+html[data-theme="dark"] .card{box-shadow:none}
+form{display:grid;gap:16px}fieldset{border:1px solid var(--line);border-radius:16px;padding:16px;margin:0}legend{font-weight:800;padding:0 6px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:6px;min-width:0}
+label{font-weight:650}.hint{font-size:.88rem;color:var(--muted);margin:0}
+input,select{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);padding:11px 12px;font:inherit}
+input:disabled,select:disabled{opacity:.45}
+.switch-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:4px 0}
+.switch-row input{width:26px;height:26px;min-height:26px;accent-color:var(--fg);flex:0 0 auto}
+.btn{min-height:48px;border:1px solid var(--btn);border-radius:999px;background:var(--btn);color:var(--btnfg);font:inherit;font-weight:750;padding:10px 18px;cursor:pointer}
+.btn.secondary{background:var(--bg);color:var(--fg);border-color:var(--fg)}
+.result{position:sticky;top:92px}.net-label{color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.07em;font-size:.8rem}
+.net{font-size:clamp(2rem,7vw,3rem);font-weight:900;letter-spacing:-.03em;line-height:1.05;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;margin-top:14px}th,td{padding:9px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}td:last-child,th:last-child{text-align:right;white-space:nowrap}
+.total td{font-weight:850;border-top:2px solid var(--fg)}
+.note{background:var(--soft);border-radius:14px;padding:14px;margin-top:14px}.warning{border:1px solid var(--fg);border-radius:14px;padding:12px 14px;margin-top:14px;display:none}.warning.show{display:block}
+.ad{border:1px dashed var(--line);border-radius:14px;background:var(--soft);color:var(--muted);display:grid;place-items:center;text-align:center;margin:22px auto;padding:10px;max-width:100%;overflow:hidden}
+.ad small{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.ad-728{width:min(728px,100%);min-height:90px}.ad-300{width:min(300px,100%);min-height:250px}.ad-320{width:min(320px,100%);min-height:50px}
+.rail{position:fixed;top:120px;width:160px;min-height:600px;z-index:5;margin:0}.rail-left{left:12px}.rail-right{right:12px}
+@media(max-width:1439px){.rail{display:none}}
+section.block{padding:30px 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.mini{border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--card)}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{border-top:4px solid var(--fg);padding-top:14px}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:750;min-height:44px;display:flex;align-items:center}
+.sources li{margin:.45rem 0}.disclaimer{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--soft)}
+footer{background:#000;color:#fff;margin-top:34px;padding:34px 0 24px}footer a{color:#fff}.foot-grid{display:grid;grid-template-columns:1.2fr 2fr;gap:24px}.foot-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;list-style:none;padding:0;margin:0}
+.sticky-ad{position:fixed;left:50%;transform:translateX(-50%);bottom:8px;z-index:30;width:min(340px,calc(100% - 16px));margin:0;background:var(--bg)}
+.sticky-ad button{position:absolute;top:4px;right:4px;width:44px;height:44px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--fg);cursor:pointer;font-size:1rem}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.result{position:static}.cards,.steps{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.fields{grid-template-columns:1fr}.card{padding:17px}.wrap{width:calc(100% - 24px)}td:last-child{white-space:normal;overflow-wrap:anywhere}.ad-728{min-height:50px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="Salary Calculator Nigeria home">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect class="sq" width="64" height="64" rx="14"/><rect class="glyph" x="12" y="18" width="40" height="28" rx="4"/><circle class="glyph" cx="32" cy="32" r="7"/><path class="glyph" d="M17 25h6M41 39h6"/></svg>
+      <span>Salary Calculator Nigeria</span>
+    </a>
+    <button class="theme-btn" id="themeToggle" type="button" aria-pressed="false" aria-label="Toggle dark and light theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<aside class="ad rail rail-left" data-ad-slot="11" data-ad-size="160x600" aria-hidden="true"><div><small>Advertisement</small>160 × 600</div></aside>
+<aside class="ad rail rail-right" data-ad-slot="12" data-ad-size="160x600" aria-hidden="true"><div><small>Advertisement</small>160 × 600</div></aside>
+
+<main class="wrap">
+  <div class="ad ad-728" data-ad-slot="1" data-ad-size="728x90" data-ad-mobile-size="320x50" aria-hidden="true"><div><small>Advertisement</small>728 × 90</div></div>
+
+  <section class="hero" aria-labelledby="page-title">
+    <p class="eyebrow">Nigeria · 2026 rules · checked 30 Dec 2026</p>
+    <h1 id="page-title">Salary Calculator Nigeria</h1>
+    <p class="lede">Turn gross pay into a clear Nigerian payslip: employee pension, optional NHF and health deductions, 2026 PAYE tax, and your net monthly take-home pay — itemised, with nothing hidden.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Your pay details</h2>
+        <form id="salaryForm" novalidate>
+          <div class="field">
+            <label for="period">Pay amounts entered as</label>
+            <select id="period">
+              <option value="monthly" selected>Monthly amounts</option>
+              <option value="annual">Annual amounts</option>
+            </select>
+            <p class="hint">Basic, housing, transport, other allowances and other payslip deductions follow this choice. Rent relief always uses annual rent.</p>
+          </div>
+
+          <fieldset>
+            <legend>Gross pay split</legend>
+            <div class="fields">
+              <div class="field"><label for="basic">Basic salary (₦)</label><input id="basic" inputmode="decimal" autocomplete="off" value="150000"></div>
+              <div class="field"><label for="housing">Housing allowance (₦)</label><input id="housing" inputmode="decimal" autocomplete="off" value="80000"></div>
+              <div class="field"><label for="transport">Transport allowance (₦)</label><input id="transport" inputmode="decimal" autocomplete="off" value="40000"></div>
+              <div class="field"><label for="otherAllowances">Other allowances (₦)</label><input id="otherAllowances" inputmode="decimal" autocomplete="off" value="30000"></div>
+            </div>
+            <p class="hint">The split matters: pension is based on at least basic + housing + transport, not automatically on all gross pay.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Pension</legend>
+            <div class="switch-row"><label for="pensionOn">Deduct employee pension (8%)</label><input id="pensionOn" type="checkbox" checked></div>
+            <div class="field">
+              <label for="pensionableOverride">Pensionable pay override (₦, optional)</label>
+              <input id="pensionableOverride" inputmode="decimal" autocomplete="off" placeholder="Leave blank for basic + housing + transport">
+              <p class="hint">Use this only if your contract defines pensionable pay differently. Employer pension (10%) is shown separately and never deducted.</p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>NHF — National Housing Fund</legend>
+            <div class="switch-row"><label for="nhfOn">Deduct NHF (2.5%)</label><input id="nhfOn" type="checkbox"></div>
+            <div class="fields">
+              <div class="field">
+                <label for="nhfBase">NHF base</label>
+                <select id="nhfBase" disabled>
+                  <option value="basic" selected>Basic salary</option>
+                  <option value="income">Monthly income (gross)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="nhfOverride">Actual NHF amount (₦ monthly, optional)</label>
+                <input id="nhfOverride" inputmode="decimal" autocomplete="off" placeholder="Overrides the 2.5% calculation" disabled>
+              </div>
+            </div>
+            <p class="hint">Off by default: NHF does not apply to every worker, and sources conflict on the base. Switch it on only if your payslip shows it.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Health deduction</legend>
+            <div class="switch-row"><label for="healthOn">Deduct health contribution</label><input id="healthOn" type="checkbox"></div>
+            <div class="field">
+              <label for="healthAmount">Employee health amount (₦ monthly)</label>
+              <input id="healthAmount" inputmode="decimal" autocomplete="off" placeholder="Enter the amount on your payslip" disabled>
+            </div>
+            <button class="btn secondary" id="healthHelper" type="button" disabled>Use 5% of basic salary</button>
+            <p class="hint">Off by default. The formal-sector guide is employee 5% / employer 10% of basic, but HMO arrangements vary — your actual payslip amount wins.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>PAYE reliefs and other deductions</legend>
+            <div class="fields">
+              <div class="field"><label for="annualRent">Annual rent actually paid (₦)</label><input id="annualRent" inputmode="decimal" autocomplete="off" value="1200000"><p class="hint">Rent relief is 20% of rent paid, capped at ₦500,000 a year.</p></div>
+              <div class="field"><label for="otherReliefs">Other eligible reliefs (₦ annual)</label><input id="otherReliefs" inputmode="decimal" autocomplete="off" value="0"><p class="hint">For example life-insurance premiums or owner-occupied home-loan interest you can evidence.</p></div>
+              <div class="field"><label for="otherDeductions">Other payslip deductions (₦)</label><input id="otherDeductions" inputmode="decimal" autocomplete="off" value="0"><p class="hint">Loan repayments, union dues and similar employer-specific deductions, in the period chosen above.</p></div>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+
+      <div>
+        <div class="card result" aria-live="polite" aria-atomic="true">
+          <p class="net-label">Net take-home pay / month</p>
+          <div class="net" id="netMonthly">₦0.00</div>
+          <p class="hint" id="netAnnual">₦0.00 per year</p>
+          <table aria-label="Monthly payslip breakdown">
+            <tbody id="breakdown"></tbody>
+          </table>
+          <div class="note" id="employerNote"></div>
+          <div class="note" id="taxNote"></div>
+          <div class="warning" id="warning" role="alert"></div>
+          <p class="hint">Formula: net = gross − employee pension − NHF − employee health − PAYE − other deductions. Monthly PAYE is the annual tax ÷ 12, an even-month estimate. For band-by-band tax detail, use the <a href="https://paye-calculator-nigeria.pages.dev/" rel="noopener">PAYE Calculator Nigeria</a>.</p>
+        </div>
+        <div class="ad ad-300" data-ad-slot="2" data-ad-size="300x250" aria-hidden="true"><div><small>Advertisement</small>300 × 250</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad ad-300" data-ad-slot="3" data-ad-size="300x250" aria-hidden="true"><div><small>Advertisement</small>300 × 250</div></div>
+
+  <section class="block" aria-labelledby="guide-title">
+    <h2 id="guide-title">What actually leaves your salary?</h2>
+    <p class="lede">A Nigerian payslip mixes statutory deductions, scheme contributions and employer-specific items. Keeping them separate is the whole point of this calculator.</p>
+    <div class="cards">
+      <article class="mini"><h3>Pension: 8% employee, 10% employer</h3><p>Under the Pension Reform Act 2014, you contribute at least 8% and your employer at least 10% of monthly emoluments — not less than basic + housing + transport. Only your 8% leaves your pay; the employer's 10% is paid on top into your RSA.</p></article>
+      <article class="mini"><h3>NHF: 2.5%, but not for everyone</h3><p>National Housing Fund contribution is 2.5%. Older material applies it to basic salary for all workers; the reported 2023 amendment ties it to monthly income and makes it voluntary for many private-sector workers. That conflict is why NHF is a switch here, not a silent deduction.</p></article>
+      <article class="mini"><h3>Health: check your payslip</h3><p>Formal-sector guidance is employee 5% and employer 10% of basic salary, but private HMO plans differ and some employers fund health cover wholly. Enter the amount you actually pay; never let a calculator invent it.</p></article>
+      <article class="mini"><h3>PAYE: 2026 bands</h3><p>From 1 January 2026 the first ₦800,000 of annual chargeable income is taxed at 0%, then 15%, 18%, 21%, 23% and 25% on higher slices. The old Consolidated Relief Allowance and 1% minimum tax no longer apply.</p></article>
+      <article class="mini"><h3>Rent relief</h3><p>Rent you actually pay earns relief of 20% of annual rent, capped at ₦500,000. It reduces chargeable income before the bands apply — it is not cash back, and you must be able to evidence the rent if asked.</p></article>
+      <article class="mini"><h3>Minimum wage</h3><p>Employment income at or below the ₦70,000 monthly national minimum wage is exempt from PAYE. Pension can still reduce take-home pay where the scheme applies, which is why a ₦70,000 salary can net less than ₦70,000.</p></article>
+    </div>
+  </section>
+
+  <div class="ad ad-728" data-ad-slot="4" data-ad-size="728x90" data-ad-mobile-size="320x50" aria-hidden="true"><div><small>Advertisement</small>728 × 90</div></div>
+
+  <section class="block" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <div class="steps">
+      <div class="step"><h3>1. Split your gross pay</h3><p>Enter basic, housing, transport and other allowances. The split sets the pension base correctly instead of taxing or pensioning everything at one rate.</p></div>
+      <div class="step"><h3>2. Switch on your real deductions</h3><p>Pension is on by default. NHF and health stay off until you confirm your employer operates them, with overrides for the exact amounts on your payslip.</p></div>
+      <div class="step"><h3>3. Read the itemised net</h3><p>PAYE is worked out on annual chargeable income after eligible deductions and rent relief, then shown monthly beside every other deduction and your annual net.</p></div>
+    </div>
+  </section>
+
+  <div class="ad ad-300" data-ad-slot="5" data-ad-size="300x250" aria-hidden="true"><div><small>Advertisement</small>300 × 250</div></div>
+  <div class="ad ad-320" data-ad-slot="6" data-ad-size="320x50" aria-hidden="true"><div><small>Advertisement</small>320 × 50</div></div>
+
+  <section class="block" aria-labelledby="example-title">
+    <h2 id="example-title">Worked example</h2>
+    <p>Gross pay of ₦300,000 a month (basic ₦150,000, housing ₦80,000, transport ₦40,000, other ₦30,000), pensionable pay ₦270,000, NHF on basic salary, health at 5% of basic, and annual rent of ₦1,200,000 gives: pension ₦21,600, NHF ₦3,750, health ₦7,500, PAYE ₦27,072.50, and <strong>net pay of ₦240,077.50 a month</strong>. Employer pension of ₦27,000 and employer health of ₦15,000 are paid on top, not deducted. Try it above by switching NHF and health on.</p>
+  </section>
+
+  <div class="ad ad-300" data-ad-slot="7" data-ad-size="300x250" aria-hidden="true"><div><small>Advertisement</small>300 × 250</div></div>
+
+  <section class="block" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <details><summary>How is net salary calculated in Nigeria?</summary><p>Net pay is gross pay minus employee pension, any NHF and health deductions you actually pay, PAYE income tax, and other payslip deductions. Employer pension and health contributions are paid on top and are not deducted from your salary.</p></details>
+    <details><summary>What pension rate is deducted from salary in Nigeria?</summary><p>The employee contributes at least 8% and the employer at least 10% of monthly emoluments, which must not be less than basic salary plus housing and transport allowances. Your contract can define a wider pensionable base — use the override field if it does.</p></details>
+    <details><summary>Is NHF deducted from every Nigerian salary?</summary><p>No. NHF is 2.5%, but whether it applies and whether the base is basic salary or monthly income depends on sector and employer practice, so this calculator leaves NHF off until you switch it on.</p></details>
+    <details><summary>Which PAYE bands does this calculator use?</summary><p>The Nigeria Tax Act 2025 bands in force from 1 January 2026: the first ₦800,000 of annual chargeable income at 0%, then 15%, 18%, 21%, 23% and 25% on higher slices. Employee pension, NHF and health contributions actually paid, plus rent relief, reduce chargeable income first.</p></details>
+    <details><summary>Why is monthly PAYE an estimate?</summary><p>PAYE bands are annual. Dividing annual tax by 12 is exact only when pay is even every month. Bonuses, arrears or a mid-year start need cumulative payroll treatment by your employer.</p></details>
+    <details><summary>Does this site store my salary figures?</summary><p>No. Calculations happen in your browser and financial inputs are never stored or sent anywhere. Only your light/dark theme choice is saved on your device.</p></details>
+  </section>
+
+  <div class="ad ad-728" data-ad-slot="8" data-ad-size="728x90" data-ad-mobile-size="320x50" aria-hidden="true"><div><small>Advertisement</small>728 × 90</div></div>
+
+  <section class="block" aria-labelledby="sources-title">
+    <h2 id="sources-title">Official sources</h2>
+    <ul class="sources">
+      <li><a href="https://lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" target="_blank" rel="noopener">Nigeria Tax Act 2025 gazette (PAYE bands, deductions, rent relief)</a></li>
+      <li><a href="https://www.nrs.gov.ng/page/nigeria-tax-reform-bill" target="_blank" rel="noopener">Nigeria Revenue Service — tax reform snapshot</a></li>
+      <li><a href="https://www.pencom.gov.ng/wp-content/uploads/2023/09/FREQUENTLY-ASKED-QUESTIONS-2023.pdf" target="_blank" rel="noopener">PenCom FAQ (pension 8% employee / 10% employer)</a></li>
+      <li><a href="https://www.nhia.gov.ng/faq/" target="_blank" rel="noopener">NHIA FAQ (health contribution guidance)</a></li>
+      <li><a href="https://fmbn.gov.ng/backend/storage/uploads/37UNgpzsyASabzhQCnHuyzFtIpnsfmW2ODvAmQSG.pdf" target="_blank" rel="noopener">FMBN — National Housing Fund Act copy</a></li>
+    </ul>
+    <div class="disclaimer">
+      <h3>Disclaimer</h3>
+      <p>Estimate only, based on 2026 rules checked on 30 December 2026 and the deductions you switch on. Actual payslips vary by employer, contract and State Internal Revenue Service. Pension, NHF and health deductions only apply where your employer operates them — check your payslip, and confirm current rules with the Nigeria Revenue Service or your State IRS.</p>
+    </div>
+  </section>
+
+  <div class="ad ad-300" data-ad-slot="9" data-ad-size="300x250" aria-hidden="true"><div><small>Advertisement</small>300 × 250</div></div>
+  <div class="ad ad-728" data-ad-slot="10" data-ad-size="728x90" data-ad-mobile-size="320x50" aria-hidden="true"><div><small>Advertisement</small>728 × 90</div></div>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand" href="./" aria-label="Salary Calculator Nigeria home">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect class="sq" width="64" height="64" rx="14"/><rect class="glyph" x="12" y="18" width="40" height="28" rx="4"/><circle class="glyph" cx="32" cy="32" r="7"/><path class="glyph" d="M17 25h6M41 39h6"/></svg>
+        <span>Salary Calculator Nigeria</span>
+      </a>
+      <p>Free Nigerian calculators with researched rules, itemised breakdowns and honest disclaimers. Estimates only — confirm official figures before you rely on them.</p>
+    </div>
+    <nav aria-label="More Nigeria calculators">
+      <h3>More Nigeria calculators</h3>
+      <ul class="foot-links">
+        <li><a href="https://paye-calculator-nigeria.pages.dev/" rel="noopener">PAYE Calculator Nigeria</a></li>
+        <li><a href="https://electricity-bill-calculator-nigeria.pages.dev/" rel="noopener">Electricity Bill Calculator Nigeria</a></li>
+        <li><a href="https://generator-fuel-cost-calculator-nigeria.pages.dev/" rel="noopener">Generator Fuel Cost Calculator Nigeria</a></li>
+        <li><a href="https://loan-calculator-nigeria.pages.dev/" rel="noopener">Loan Calculator Nigeria</a></li>
+        <li><a href="https://vat-calculator-nigeria.pages.dev/" rel="noopener">VAT Calculator Nigeria</a></li>
+        <li><a href="https://rent-calculator-nigeria.pages.dev/" rel="noopener">Rent Calculator Nigeria</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<div class="ad ad-320 sticky-ad" id="stickyAd" data-ad-slot="13" data-ad-size="320x50" aria-label="Advertisement">
+  <div><small>Advertisement</small>320 × 50</div>
+  <button type="button" id="closeStickyAd" aria-label="Close advertisement">×</button>
+</div>
+
+<script>
+(function(){
+"use strict";
+var MINIMUM_WAGE_MONTHLY=70000;
+var BANDS=[[800000,0],[2200000,0.15],[9000000,0.18],[13000000,0.21],[25000000,0.23],[Infinity,0.25]];
+function parseAmount(value){
+  if(value===null||value===undefined)return 0;
+  var n=parseFloat(String(value).replace(/,/g,"").trim());
+  if(!isFinite(n)||n<0)return 0;
+  return n;
+}
+function payeAnnual(chargeable){
+  var remaining=Math.max(0,chargeable),tax=0;
+  for(var i=0;i<BANDS.length;i++){
+    var slice=Math.min(remaining,BANDS[i][0]);
+    tax+=slice*BANDS[i][1];
+    remaining-=slice;
+    if(remaining<=0)break;
+  }
+  return tax;
+}
+function calculateSalary(input){
+  var divisor=input.period==="annual"?12:1;
+  var basic=parseAmount(input.basic)/divisor;
+  var housing=parseAmount(input.housing)/divisor;
+  var transport=parseAmount(input.transport)/divisor;
+  var otherAllowances=parseAmount(input.otherAllowances)/divisor;
+  var gross=basic+housing+transport+otherAllowances;
+  var pensionableDefault=basic+housing+transport;
+  var pensionable=input.pensionableOverride===""||input.pensionableOverride===null||input.pensionableOverride===undefined
+    ? pensionableDefault : parseAmount(input.pensionableOverride)/divisor;
+  var pension=input.pensionOn?0.08*pensionable:0;
+  var employerPension=input.pensionOn?0.10*pensionable:0;
+  var nhf=0;
+  if(input.nhfOn){
+    if(input.nhfOverride!==""&&input.nhfOverride!==null&&input.nhfOverride!==undefined){
+      nhf=parseAmount(input.nhfOverride);
+    }else{
+      nhf=0.025*(input.nhfBase==="income"?gross:basic);
+    }
+  }
+  var health=input.healthOn?parseAmount(input.healthAmount):0;
+  var employerHealth=input.healthOn?0.10*basic:0;
+  var rentRelief=Math.min(0.20*parseAmount(input.annualRent),500000);
+  var otherReliefs=parseAmount(input.otherReliefs);
+  var annualGross=gross*12;
+  var chargeable=Math.max(0,annualGross-(pension+nhf+health)*12-rentRelief-otherReliefs);
+  var annualPaye=gross<=MINIMUM_WAGE_MONTHLY?0:payeAnnual(chargeable);
+  var paye=annualPaye/12;
+  var otherDeductions=parseAmount(input.otherDeductions)/divisor;
+  var totalDeductions=pension+nhf+health+paye+otherDeductions;
+  var net=gross-totalDeductions;
+  return {
+    basic:basic,housing:housing,transport:transport,otherAllowances:otherAllowances,
+    gross:gross,pensionable:pensionable,pension:pension,employerPension:employerPension,
+    nhf:nhf,health:health,employerHealth:employerHealth,rentRelief:rentRelief,
+    chargeable:chargeable,annualPaye:annualPaye,paye:paye,otherDeductions:otherDeductions,
+    totalDeductions:totalDeductions,netMonthly:net,netAnnual:net*12,
+    minimumWageExempt:gross<=MINIMUM_WAGE_MONTHLY&&gross>0
+  };
+}
+function fmt(n){
+  var sign=n<0?"-":"";
+  return sign+"₦"+Math.abs(n).toLocaleString("en-NG",{minimumFractionDigits:2,maximumFractionDigits:2});
+}
+function el(id){return document.getElementById(id);}
+function readInput(){
+  return {
+    period:el("period").value,
+    basic:el("basic").value,housing:el("housing").value,transport:el("transport").value,
+    otherAllowances:el("otherAllowances").value,
+    pensionOn:el("pensionOn").checked,pensionableOverride:el("pensionableOverride").value,
+    nhfOn:el("nhfOn").checked,nhfBase:el("nhfBase").value,nhfOverride:el("nhfOverride").value,
+    healthOn:el("healthOn").checked,healthAmount:el("healthAmount").value,
+    annualRent:el("annualRent").value,otherReliefs:el("otherReliefs").value,
+    otherDeductions:el("otherDeductions").value
+  };
+}
+function syncDisabled(){
+  var nhfOn=el("nhfOn").checked,healthOn=el("healthOn").checked;
+  el("nhfBase").disabled=!nhfOn;el("nhfOverride").disabled=!nhfOn;
+  el("healthAmount").disabled=!healthOn;el("healthHelper").disabled=!healthOn;
+  el("pensionableOverride").disabled=!el("pensionOn").checked;
+}
+function render(){
+  syncDisabled();
+  var r=calculateSalary(readInput());
+  el("netMonthly").textContent=fmt(r.netMonthly);
+  el("netAnnual").textContent=fmt(r.netAnnual)+" per year";
+  var rows=[
+    ["Gross pay",r.gross,false],
+    ["Employee pension (8% of "+fmt(r.pensionable)+")",-r.pension,false],
+    ["NHF",-r.nhf,false],
+    ["Health deduction",-r.health,false],
+    ["PAYE income tax",-r.paye,false],
+    ["Other deductions",-r.otherDeductions,false],
+    ["Total deductions",-r.totalDeductions,false],
+    ["Net take-home pay",r.netMonthly,true]
+  ];
+  el("breakdown").innerHTML=rows.map(function(row){
+    return "<tr"+(row[2]?' class="total"':"")+"><td>"+row[0]+"</td><td>"+fmt(row[1])+"</td></tr>";
+  }).join("");
+  el("employerNote").innerHTML="<strong>Paid on top by your employer (not deducted):</strong> pension "+fmt(r.employerPension)+" / month"+
+    (r.employerHealth>0?", health "+fmt(r.employerHealth)+" / month (10% of basic guide)":"")+".";
+  el("taxNote").innerHTML="<strong>PAYE detail:</strong> annual chargeable income "+fmt(r.chargeable)+
+    " after eligible deductions and rent relief of "+fmt(r.rentRelief)+"; annual PAYE "+fmt(r.annualPaye)+
+    (r.minimumWageExempt?". Gross pay is at or below the ₦70,000 minimum wage, so PAYE is ₦0.":".");
+  var warnings=[];
+  if(r.pensionable>r.gross&&r.gross>0)warnings.push("Pensionable pay is higher than gross pay. Check the override — pension is being calculated on more than you earn.");
+  if(r.totalDeductions>r.gross&&r.gross>0)warnings.push("Total deductions are higher than gross pay, so net pay is negative. Check the deduction amounts.");
+  if(r.gross===0)warnings.push("Enter your basic salary and allowances to see your take-home pay.");
+  var warning=el("warning");
+  warning.textContent=warnings.join(" ");
+  warning.className="warning"+(warnings.length?" show":"");
+}
+var form=el("salaryForm");
+form.addEventListener("input",render);
+form.addEventListener("change",render);
+el("healthHelper").addEventListener("click",function(){
+  var divisor=el("period").value==="annual"?12:1;
+  var basicMonthly=parseAmount(el("basic").value)/divisor;
+  el("healthAmount").value=(0.05*basicMonthly).toFixed(2);
+  render();
+});
+el("themeToggle").addEventListener("click",function(){
+  var next=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+  document.documentElement.setAttribute("data-theme",next);
+  try{localStorage.setItem("theme",next);}catch(e){} this.setAttribute('aria-pressed',next==='dark'?'true':'false');
+});
+el("closeStickyAd").addEventListener("click",function(){
+  el("stickyAd").style.display="none";
+  document.body.style.paddingBottom="0";
+});
+document.getElementById('themeToggle').setAttribute('aria-pressed',document.documentElement.getAttribute('data-theme')==='dark'?'true':'false');
+render();
+if(typeof module!=="undefined"&&module.exports){module.exports={calculateSalary:calculateSalary,payeAnnual:payeAnnual};}
+})();
+</script>
+</body>
+</html>

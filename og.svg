@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Salary Calculator Nigeria — Gross to Net Take-Home Pay</title>
+  <desc id="desc">Black and white share image with a banknote logo mark and the words Salary Calculator Nigeria.</desc>
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <rect x="72" y="72" width="1056" height="486" rx="36" fill="none" stroke="#000000" stroke-width="6"/>
+  <g transform="translate(120 150)">
+    <rect width="180" height="180" rx="40" fill="#000000"/>
+    <rect x="34" y="50" width="112" height="80" rx="12" fill="none" stroke="#ffffff" stroke-width="11"/>
+    <circle cx="90" cy="90" r="20" fill="none" stroke="#ffffff" stroke-width="11"/>
+    <path d="M48 70h16M116 110h16" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <text x="350" y="245" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" fill="#000000">Salary Calculator</text>
+  <text x="350" y="330" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" fill="#000000">Nigeria</text>
+  <text x="352" y="405" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#333333">Gross to net take-home pay · 2026 PAYE</text>
+  <rect x="352" y="445" width="520" height="10" rx="5" fill="#000000"/>
+</svg>
